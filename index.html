@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ontora | My World</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: Georgia, serif;
+    text-align: center;
+}
+
+header {
+    padding: 25px;
+    border-bottom: 1px solid #292929;
+}
+
+.logo {
+    font-size: 24px;
+    letter-spacing: 5px;
+    color: #d5d5d5;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.small {
+    color: #999;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(48px, 12vw, 90px);
+    letter-spacing: 5px;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #888;
+}
+
+.description {
+    color: #aaa;
+    line-height: 1.8;
+    max-width: 400px;
+}
+
+.btn {
+    margin-top: 35px;
+    padding: 13px 30px;
+    border: 1px solid #777;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: white;
+    color: black;
+}
+
+section {
+    padding: 75px 20px;
+    border-top: 1px solid #222;
+}
+
+h2 {
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+section p {
+    color: #aaa;
+    line-height: 1.9;
+}
+
+footer {
+    padding: 25px;
+    color: #666;
+    font-size: 12px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ONTORA</div>
+</header>
+
+<div class="hero">
+    <p class="small">WELCOME </p>
+    <h1>I'm <span>Ontora.</span></h1>
+    <p class="description">
+        A little world of dreams, memories and beautiful moments.
+    </p>
+    <a href="#about" class="btn">EXPLORE MY WORLD</a>
+</div>
+
+<section id="about">
+    <h2>ABOUT ME</h2>
+    <p>
+        Hello! I'm Ontora.<br>
+        Welcome to my little corner of the internet.
+    </p>
+</section>
+
+<section>
+    <h2>MY INTERESTS</h2>
+    <p>Music · Dreams · Photography · Books</p>
+</section>
+
+<footer>
+    Made with love ♡ by Ontora
+</footer>
+
+</body>
+</html>
